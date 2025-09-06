@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "Sunrise Chardonnay",
+    "vineyard_id": 1,
+    "variety_id": 1,
+    "year": 2021,
+    "alcohol_percent": 13.5,
+    "volume_liters": 1200.0,
+    "price": 12.5
+  },
+  {
+    "id": 2,
+    "name": "River Sauvignon",
+    "vineyard_id": 3,
+    "variety_id": 2,
+    "year": 2022,
+    "alcohol_percent": 12.8,
+    "volume_liters": 800.0,
+    "price": 11.0
+  },
+  {
+    "id": 3,
+    "name": "Oak Merlot Reserve",
+    "vineyard_id": 2,
+    "variety_id": 3,
+    "year": 2019,
+    "alcohol_percent": 14.2,
+    "volume_liters": 600.0,
+    "price": 20.0
+  },
+  {
+    "id": 4,
+    "name": "Valley Cabernet",
+    "vineyard_id": 1,
+    "variety_id": 4,
+    "year": 2020,
+    "alcohol_percent": 14.5,
+    "volume_liters": 400.0,
+    "price": 25.0
+  },
+  {
+    "id": 5,
+    "name": "Noir Elegance",
+    "vineyard_id": 2,
+    "variety_id": 5,
+    "year": 2021,
+    "alcohol_percent": 13.0,
+    "volume_liters": 300.0,
+    "price": 30.0
+  },
+  {
+    "id": 6,
+    "name": "Abrau Dyurso",
+    "vineyard_id": 432,
+    "variety_id": 4543,
+    "year": 2019,
+    "alcohol_percent": "",
+    "volume_liters": "",
+    "price": ""
+  },
+  {
+    "id": 7,
+    "name": "Abrau Dyurso",
+    "vineyard_id": 432,
+    "variety_id": 4543,
+    "year": 2019,
+    "alcohol_percent": "",
+    "volume_liters": "",
+    "price": ""
+  },
+  {
+    "id": 8,
+    "name": "Abrau Dyurso",
+    "vineyard_id": 432,
+    "variety_id": 4543,
+    "year": 2019,
+    "alcohol_percent": "",
+    "volume_liters": "",
+    "price": ""
+  }
+]

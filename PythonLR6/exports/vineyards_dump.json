@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "Sunny Slope",
+    "location": "South Valley",
+    "area_hectares": 12.5
+  },
+  {
+    "id": 2,
+    "name": "Old Oak Estate",
+    "location": "North Hills",
+    "area_hectares": 8.3
+  },
+  {
+    "id": 3,
+    "name": "Riverside Domain",
+    "location": "East River",
+    "area_hectares": 15.0
+  }
+]

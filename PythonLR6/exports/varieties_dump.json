@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Chardonnay",
+    "color": "white"
+  },
+  {
+    "id": 2,
+    "name": "Sauvignon Blanc",
+    "color": "white"
+  },
+  {
+    "id": 3,
+    "name": "Merlot",
+    "color": "red"
+  },
+  {
+    "id": 4,
+    "name": "Cabernet Sauvignon",
+    "color": "red"
+  },
+  {
+    "id": 5,
+    "name": "Pinot Noir",
+    "color": "red"
+  },
+  {
+    "id": 6,
+    "name": "Grenache",
+    "color": "red"
+  }
+]

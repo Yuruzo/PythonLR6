@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Просмотр таблиц</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background: #f8f8f8;
+        }
+        h2 {
+            color: #333;
+        }
+        table {
+            border-collapse: collapse;
+            width: 80%;
+            background: white;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        th, td {
+            border: 1px solid #ccc;
+            padding: 8px 12px;
+            text-align: left;
+        }
+        th {
+            background: #eee;
+        }
+    </style>
+</head>
+<body>
+    <h2>Таблица "Винодельни"</h2>
+    <table id="vineyardsTable">
+        <thead></thead>
+        <tbody></tbody>
+    </table>
+
+    <script>
+        async function loadData() {
+            try {
+                const response = await fetch("../exports/vineyards_dump.json");
+                const data = await response.json();
+
+                const table = document.getElementById("vineyardsTable");
+                const thead = table.querySelector("thead");
+                const tbody = table.querySelector("tbody");
+
+                // Заголовки
+                const headers = Object.keys(data[0]);
+                thead.innerHTML = "<tr>" + headers.map(h => `<th>${h}</th>`).join("") + "</tr>";
+
+                // Строки
+                tbody.innerHTML = data.map(row =>
+                    "<tr>" + headers.map(h => `<td>${row[h]}</td>`).join("") + "</tr>`
+                ).join("");
+            } catch (err) {
+                document.body.innerHTML += "<p style='color:red'>Ошибка загрузки JSON!</p>";
+                console.error(err);
+            }
+        }
+
+        loadData();
+    </script>
+</body>
+</html>
